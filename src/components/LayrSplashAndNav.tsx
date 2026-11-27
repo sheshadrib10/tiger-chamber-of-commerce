@@ -28,7 +28,7 @@ export const LayrSplashAndNav: React.FC<LayrSplashAndNavProps> = ({
     <>
       {/* 1. Entry Gate — Sound Required */}
       {!entered && (
-        <div className="fixed inset-0 z-[1000] bg-black text-white flex flex-col justify-between p-[6vw] md:p-[4vw] select-none">
+        <div className="fixed inset-0 z-[1000] bg-black text-white flex flex-col justify-between p-[6vw] md:p-[4vw] overflow-y-auto select-none">
           <div className="flex items-center justify-between">
             <TigerChamberLogo variant="light" size="lg" showSubtitle={true} />
             <span className="hidden sm:inline font-mono-tech text-xs text-[#FF0033] uppercase tracking-widest">

@@ -83,7 +83,7 @@ export const LayrDirectories: React.FC<LayrDirectoriesProps> = ({ onOpenModal })
         </div>
 
         {/* Corridor Selector Row */}
-        <div className="grid grid-cols-2 lg:grid-cols-4 border-t border-l border-white/20 mb-12">
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 border-t border-l border-white/20 mb-12">
           {CORRIDORS_DATA.map((corridor) => {
             const active = corridor.id === selectedCorridorId;
             return (

@@ -46,14 +46,14 @@ export const LayrHeroAndManifesto: React.FC<LayrHeroAndManifestoProps> = ({
         <div className="absolute inset-0 bg-gradient-to-t from-black via-black/25 to-black/60 pointer-events-none z-[1]" />
 
         <div className="relative z-10 my-auto">
-          <div className="flex flex-wrap items-baseline gap-x-4 md:gap-x-6">
-            <h1 className="font-display text-[19vw] md:text-[13.5vw] leading-[0.82] uppercase tracking-tight text-white">
+          <div className="flex flex-wrap items-baseline gap-x-2 sm:gap-x-4 md:gap-x-6">
+            <h1 className="font-display text-[16.5vw] sm:text-[15vw] md:text-[13.5vw] leading-[0.82] uppercase tracking-tight text-white">
               TIGER
             </h1>
-            <span className="font-display text-[19vw] md:text-[13.5vw] leading-[0.82] text-[#FF0033]">
+            <span className="font-display text-[16.5vw] sm:text-[15vw] md:text-[13.5vw] leading-[0.82] text-[#FF0033]">
               .
             </span>
-            <h1 className="font-display text-[19vw] md:text-[13.5vw] leading-[0.82] uppercase tracking-tight text-white">
+            <h1 className="font-display text-[16.5vw] sm:text-[15vw] md:text-[13.5vw] leading-[0.82] uppercase tracking-tight text-white">
               CHAMBER
             </h1>
           </div>

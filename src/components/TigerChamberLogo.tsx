@@ -14,23 +14,23 @@ export const TigerChamberLogo: React.FC<TigerChamberLogoProps> = ({
   showSubtitle = false
 }) => {
   const iconSizes = {
-    sm: 'w-9 h-9',
-    md: 'w-11 h-11',
-    lg: 'w-12 h-12 md:w-14 md:h-14',
-    hero: 'w-16 h-16 md:w-20 md:h-20'
+    sm: 'w-8 h-8 sm:w-9 sm:h-9',
+    md: 'w-9 h-9 sm:w-11 sm:h-11',
+    lg: 'w-9 h-9 sm:w-12 sm:h-12 md:w-14 md:h-14',
+    hero: 'w-14 h-14 md:w-20 md:h-20'
   };
 
   const titleSizes = {
     sm: 'text-sm md:text-base',
     md: 'text-base md:text-lg',
-    lg: 'text-lg md:text-2xl',
+    lg: 'text-base sm:text-xl md:text-2xl',
     hero: 'text-2xl sm:text-3xl'
   };
 
   const subSizes = {
-    sm: 'text-[8px]',
-    md: 'text-[9px]',
-    lg: 'text-[9.5px] md:text-[10.5px]',
+    sm: 'text-[7.5px]',
+    md: 'text-[8.5px]',
+    lg: 'text-[8px] sm:text-[9.5px] md:text-[10.5px]',
     hero: 'text-xs'
   };
 
